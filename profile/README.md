@@ -1,4 +1,4 @@
-# App Brewing Company
+# Kanjiverse
 
 This repository holds the organization's **public, static defaults**: the
 org profile, community-health files (issue/PR templates, security policy),
