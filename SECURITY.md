@@ -10,7 +10,7 @@
 
 ## Reporting a vulnerability
 
-Report privately to **security@appbrew.co** or, where available, via the
+Report privately to **contact@kanjiverse.com** or, where available, via the
 repository's **GitHub Security Advisories** ("Report a vulnerability" in the
 Security tab). Please do **not** open a public issue containing vulnerability
 details, credentials, customer data, or exploit steps.
